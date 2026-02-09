@@ -1,0 +1,24 @@
+# 1. Virtual Environment (Crucial: never upload this)
+venv/
+env/
+.env
+
+# 2. Python compiled files
+__pycache__/
+*.py[cod]
+
+# 3. Dataset (Don't upload 100MB of MNIST data)
+data/
+MNIST/
+
+# 4. VS Code Settings (User specific)
+.vscode/
+
+# 5. Model Checkpoints & Results (Optional: keep repo clean)
+*.pt
+*.pth
+output/
+results/
+
+# 6. MNIST raw download folder
+MNIST/raw/
